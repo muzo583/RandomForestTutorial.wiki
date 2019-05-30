@@ -84,3 +84,14 @@ capitalAve 137.1152451
 capitalLong 120.1520829
 
 your 116.6134519
+
+# Reference:
+@book{Toomey2014,
+author = {Toomey, Dan and Gondaliya, Reviewers Amar and Rafi, Mohammad and Yin, Tengfei},
+file = {:home/mustafa/.local/share/data/Mendeley Ltd./Mendeley Desktop/Downloaded/Toomey et al. - 2014 - R for Data Science Learn and explore the fundamentals of data science with R R for Data Science Credits.pdf:pdf},
+isbn = {978-1-78439-086-0},
+keywords = {www.it-ebooks.info},
+title = {{R for Data Science Learn and explore the fundamentals of data science with R R for Data Science Credits}},
+url = {www.it-ebooks.info},
+year = {2014}
+}
